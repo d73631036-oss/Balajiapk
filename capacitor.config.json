@@ -1,0 +1,8 @@
+{
+  "appId": "com.balajidiagnostic.hrms",
+  "appName": "Balaji HRMS",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
