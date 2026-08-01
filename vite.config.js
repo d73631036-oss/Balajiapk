@@ -3,12 +3,14 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
-  build: {
-    rollupOptions: {
-      external: [
-        '@capacitor-community/background-geolocation'
-      ]
+  optimizeDeps: {
+    exclude: ['@capacitor-community/background-geolocation']
+  },
+  resolve: {
+    alias: {
+      '@capacitor-community/background-geolocation': '@capacitor/core'
     }
   }
 });
+
 
